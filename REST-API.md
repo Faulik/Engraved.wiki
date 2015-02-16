@@ -8,5 +8,5 @@ Link | Type | Desc
 /raws/packs | PUT | Update pack
 /raws/packs/{pack_name} | GET | Get all raw file names in pack
 /raws/packs/{pack_name}/{file_name} | GET | Get file from pack
+/raws/packs/{pack_name}/{file_name}?format=json | GET | Get file for d3 lib
 /raws/packs/{pack_name}/{file_name} | PUT | Update file in pack
-/raws/packs/{pack_name}/{file_name}/json | GET | Get file for d3 lib
